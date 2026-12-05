@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
@@ -14,7 +14,39 @@
 </head>
 
 <body>
-    <header></header>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="#" class="logo">
+                    <img src="./src/img/SVG.png" alt="GameShelf Logo" class="logo__icon">
+                    <span class="logo__text">Game<span class="logo__accent">Shelf</span></span>
+                </a>
+
+                <nav class="header__menu nav">
+                    <ul class="nav__list">
+                        <li class="menu__item">
+                            <a href="#" class="menu__link menu__link--active">Home</a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#collection" class="menu__link">Collection</a>
+                        </li>
+                        <li class="menu__item">
+                            <a href="#about" class="menu__link">About</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <div class="header__actions">
+                    <label class="theme-switch" aria-label="Toggle theme">
+                        <input type="checkbox" id="theme-toggle" class="theme-switch__input">
+                        <span class="theme-switch__btn"></span>
+                    </label>
+                    <a href="#login" class="header__login">Log in</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
     <main>
         <section class="hero">
             <div class="container">
@@ -22,7 +54,8 @@
                     <div class="hero__content">
                         <p class="hero__subtitle">CURATED WORLDS. ENDLESS STORIES</p>
                         <h1 class="hero__title">
-                            Discover Your Next <span class="hero__title-accent">Adventure</span>
+                            Discover Your <span class="hero__line">Next</span> <span
+                                class="hero__accent">Adventure</span>
                         </h1>
                         <p class="hero__desc">
                             Explore a handpicked collection of unforgettable video games, from iconic classics to the
@@ -31,15 +64,15 @@
                         <a href="#games" class="hero__btn">Explore Games</a>
                     </div>
 
-                    <article class="hero__card featured-card">
-                        <img src="./src/img/hero.jpg" alt="Beyond the Horizon" class="featured-card__img">
-                        <div class="featured-card__overlay">
-                            <div class="featured-card__info">
-                                <span class="featured-card__label">FEATURED WORLD</span>
-                                <h2 class="featured-card__title">Beyond the Horizon</h2>
+                    <article class="hero__card card">
+                        <img src="./src/img/hero.jpg" alt="Beyond the Horizon" class="card__img">
+                        <div class="card__overlay">
+                            <div class="card__info">
+                                <span class="card__label">FEATURED WORLD</span>
+                                <h2 class="card__title">Beyond the Horizon</h2>
                             </div>
-                            <div class="featured-card__rating">
-                                <span>9.6</span>
+                            <div class="card__rating">
+                                <span class="card__rating-value">9.6</span>
                             </div>
                         </div>
                     </article>
@@ -62,6 +95,7 @@
             </div>
         </section>
     </main>
+
     <footer></footer>
 
     <script type="module" src="./src/js/main.js"></script>
