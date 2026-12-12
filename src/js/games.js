@@ -7,7 +7,7 @@ export const games = [
         platform: "PC",
         rating: 9.8,
         hoursPlayed: 124,
-        cover: "./images/witcher.jpg",
+        cover: "./src/img/witcher.jpg",
     },
     {
         id: 2,
@@ -17,7 +17,7 @@ export const games = [
         platform: "PC",
         rating: 9.7,
         hoursPlayed: 86,
-        cover: "./images/rdr2.jpg",
+        cover: "./src/img/rdr2.jpg",
     },
     {
         id: 3,
@@ -27,7 +27,7 @@ export const games = [
         platform: "PC",
         rating: 9.2,
         hoursPlayed: 56,
-        cover: "./images/cyberpunk.jpg",
+        cover: "./src/img/cyberpunk.jpg",
     },
     {
         id: 4,
@@ -37,7 +37,7 @@ export const games = [
         platform: "PlayStation",
         rating: 9.5,
         hoursPlayed: 112,
-        cover: "./images/elden-ring.jpg",
+        cover: "./src/img/elden-ring.jpg",
     },
     {
         id: 5,
@@ -47,7 +47,7 @@ export const games = [
         platform: "PC",
         rating: 9.3,
         hoursPlayed: 210,
-        cover: "./images/minecraft.jpg",
+        cover: "./src/img/minecraft.jpg",
     },
     {
         id: 6,
@@ -57,7 +57,7 @@ export const games = [
         platform: "PC",
         rating: 9.0,
         hoursPlayed: 34,
-        cover: "./images/hades.jpg",
+        cover: "./src/img/hades.jpg",
     },
     {
         id: 7,
@@ -67,7 +67,7 @@ export const games = [
         platform: "PC",
         rating: 9.1,
         hoursPlayed: 42,
-        cover: "./images/hollow-knight.jpg",
+        cover: "./src/img/hollow-knight.jpg",
     },
     {
         id: 8,
@@ -77,7 +77,7 @@ export const games = [
         platform: "Xbox",
         rating: 8.9,
         hoursPlayed: 67,
-        cover: "./images/forza.jpg",
+        cover: "./src/img/forza.jpg",
     },
     {
         id: 9,
@@ -87,7 +87,7 @@ export const games = [
         platform: "PC",
         rating: 9.4,
         hoursPlayed: 18,
-        cover: "./images/portal2.jpg",
+        cover: "./src/img/portal2.jpg",
     },
     {
         id: 10,
@@ -97,7 +97,7 @@ export const games = [
         platform: "PlayStation",
         rating: 9.2,
         hoursPlayed: 48,
-        cover: "./images/god-of-war.jpg",
+        cover: "./src/img/god-of-war.jpg",
     },
     {
         id: 11,
@@ -107,7 +107,7 @@ export const games = [
         platform: "PC",
         rating: 8.8,
         hoursPlayed: 95,
-        cover: "./images/civilization.jpg",
+        cover: "./src/img/civilization.jpg",
     },
     {
         id: 12,
@@ -117,6 +117,6 @@ export const games = [
         platform: "PC",
         rating: 8.7,
         hoursPlayed: 27,
-        cover: "./images/doom.jpg",
+        cover: "./src/img/doom.jpg",
     },
 ];
