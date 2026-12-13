@@ -28,12 +28,5 @@ export const renderGames = (gameContainer, games) => {
         console.error("Відсутній контейнер для ігор");
         return;
     }
-
-    gameContainer.innerHTML = games.map(createGameCard).join("");
-
-    gameContainer.querySelectorAll(".game-card__img").forEach((img) => {
-        img.addEventListener("error", () => {
-            img.style.visibility = "hidden";
-        });
-    });
+const markup = 
 };
