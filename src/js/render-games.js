@@ -28,5 +28,9 @@ export const renderGames = (gameContainer, games) => {
         console.error("Відсутній контейнер для ігор");
         return;
     }
-const markup = 
+const markup = `<ul class = "games__list">${games.map(createGameCard).join("") }</ul>
+<p class="games__count">Showing <strong>${games.length}</strong> of <strong>${games.length}</strong> games</p>`
+gameContainer.innerHTML=markup
 };
+
+
